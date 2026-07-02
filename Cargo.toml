@@ -1,9 +1,14 @@
 [workspace]
 resolver = "2"
-members = ["fstrace-common"]
+members = ["fstrace-common", "fstrace-ebpf"]
+default-members = ["fstrace-common"]
 
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
 authors = ["Andre Amor"]
 repository = "https://github.com/Andre-Amor/fstrace"
+
+[workspace.dependencies]
+aya-ebpf = "0.2.1"
+which = "8"

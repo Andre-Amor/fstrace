@@ -1,0 +1,18 @@
+[package]
+name = "fstrace-ebpf"
+description = "eBPF programs for fstrace"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+repository.workspace = true
+license = "GPL-2.0-only"
+
+[dependencies]
+aya-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "fstrace"
+path = "src/main.rs"
