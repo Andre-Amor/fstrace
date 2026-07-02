@@ -1,0 +1,8 @@
+[package]
+name = "fstrace-common"
+description = "Shared types for fstrace and its eBPF programs."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+repository.workspace = true
+license = "MIT"

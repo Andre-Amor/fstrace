@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["fstrace-common"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Andre Amor"]
+repository = "https://github.com/Andre-Amor/fstrace"
